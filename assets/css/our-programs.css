@@ -1,0 +1,18 @@
+.preview-img{
+    height: 25rem;
+    overflow: hidden;
+}
+.program-card{
+    box-shadow: 0 0 1px ;
+    border-radius: 10px;
+    padding: 10px;
+}
+.btn-outline-primary {
+    border-color: #ef6603 !important;
+    color: #ef6603 !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ef6603 !important;
+    color: white !important;
+}

@@ -1,0 +1,87 @@
+/*colors*/
+#E38B29
+#F1A661
+#FFD8A9
+#FDEEDC
+
+ :root {
+      --inspirex-primary: #E38B29; /* Warm orange */
+      --inspirex-accent: #F1A661; /* Peach */
+      --inspirex-light: #FFD8A9;  /* Light beige */
+      --inspirex-soft: #FDEEDC;  /* Cream */
+    }
+
+    .test{
+        color: violet;
+        background-color: red;
+    }
+    /* Section Background */
+    .inspirex-bg {
+      background: linear-gradient(135deg, var(--inspirex-soft) 0%, var(--inspirex-light) 100%);
+    }
+
+    /* Cute Card */
+    .cute-card {
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+      overflow: hidden;
+      background: #fff;
+    }
+    .cute-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+    }
+
+    /* Bridging Gaps */
+    .bridging-gaps {
+      background: linear-gradient(45deg, var(--inspirex-primary), var(--inspirex-accent));
+      color: white;
+    }
+
+    /* Mission / Vision Cards */
+    .mission-card {
+      border-top: 5px solid var(--inspirex-primary);
+    }
+    .vision-card {
+      border-top: 5px solid var(--inspirex-accent);
+    }
+
+    /* What We Do Cards */
+    .what-we-do-card {
+      border-top: 5px solid var(--inspirex-soft);
+    }
+
+    /* Card Icons */
+    .card-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Highlight Text */
+    .highlight-text {
+      color: var(--inspirex-primary);
+      font-weight: 600;
+    }
+
+    /* Section Title */
+    h2.display-4 {
+      color: var(--inspirex-primary);
+    }
+
+    /* CTA Button */
+    .btn-inspirex {
+      background: var(--inspirex-primary);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .btn-inspirex:hover {
+      background: var(--inspirex-accent);
+      transform: scale(1.05);
+      color: white;
+    }

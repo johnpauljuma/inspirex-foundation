@@ -1,0 +1,283 @@
+.get-involved-hero{
+    
+    height: 20vh;
+}
+.get-involved-hero::before {
+    content: ""; 
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2); 
+    z-index: 1;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2; 
+    margin-bottom: 10px;
+}  
+
+.hero-overlay h1 {
+    font-size: 2.0rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff;
+}
+  
+.section-bg-2 {
+    background: rgba(0, 0, 0, 0.3); 
+    height: 70vh;
+    width: 100%;
+    padding: 20px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.events-container {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+/* 3D Image Styling */
+.event-image {
+    width: 100%;
+    max-width: 700px;
+    height: 450px;
+    transform: rotateY(-10deg) rotateX(5deg);
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+.event-image:hover {
+    transform: rotateY(0deg) rotateX(0deg) scale(1.05);
+}
+
+/* Parallelogram Text Box */
+.event-text {
+    background-color: rgba(0, 0, 0, 0.2);
+    color: white;
+    padding: 40px;
+    transform: skewX(-10deg);
+    box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    transition: transform 0.3s ease-in-out;
+    float: right;
+    border-radius: 20px;
+    height: fit-content;
+   
+}
+
+.event-text:hover {
+    transform: skewX(-5deg) scale(1.02);
+}
+
+/* Reset text skew inside box */
+.event-text h2,
+.event-text p {
+    transform: skewX(10deg);
+}
+.icon {
+    font-size: 2rem;
+    color: #ef6603;
+}
+.cta-btn {
+    background-color: #ef6603;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.cta-btn:hover {
+    background-color: #d45402;
+    color: white;
+}
+
+  .wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  
+  .item {
+    
+    height: 50px;
+    margin: 10px;
+    position: relative;
+  }
+  
+  button {
+    border: 1px solid white;
+    background: #fd7e14;
+    width: 100%;
+    padding: 15px;
+    border-radius: 3px;
+    color: #fff;
+    transition: background 0.5s ease;
+  }
+
+  button a{
+    color: #fff;
+    font-weight: bold;
+  }
+
+  button:hover {
+    background: #fff;
+    color: #fd7e14;
+    font-weight: normal;
+  }
+  
+  button:hover i {
+    color: #fd7e14;
+  }
+  button:hover a{
+    color: #fd7e14;
+  }
+  
+  button i {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 20px;
+
+  }
+  
+  .arrow2 {
+    animation: slide2 1s ease-in-out infinite;
+  }
+  
+  @keyframes slide2 {
+    0%,
+    100% {
+      transform: translate(0, 0) rotate(45deg);
+    }
+  
+    50% {
+      transform: translate(10px, 10px) rotate(45deg);
+    }
+  }
+  
+  .invest-young-section {
+    background: linear-gradient(135deg, #f9f9f9, #eef1f6);
+}
+
+.text-content {
+    padding: 20px;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits-list li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+}
+
+.benefits-list strong {
+    color: #ef6603;
+}
+
+.image-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.btn-primary {
+    background-color: #E38B29;
+    border-color: #E38B29;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #d35400;
+    border-color: #d35400;
+}
+  
+.career-equity-section {
+    background: rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.career-card {
+    background: #ffffff;
+    border-radius: 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+}
+
+.text-content {
+    padding: 20px;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits-list li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+}
+
+.benefits-list strong {
+    color: #fd7e14;
+}
+
+.image-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.floating-img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.btn-custom {
+    background-color: #fd7e14;
+    border-color: #fd7e14;
+    padding: 10px 20px;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-custom:hover {
+    background-color: #fd7e14;
+    border-color: #fd7e14;
+}

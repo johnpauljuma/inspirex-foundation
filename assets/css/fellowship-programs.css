@@ -1,0 +1,97 @@
+.hero-section {
+    text-align: left;
+    margin: auto;
+    width: 100%;
+    display: flex;
+}
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.fellowship-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.fellowship-card:hover {
+    transform: translateY(-5px);
+}
+.program-card{
+    box-shadow: 0 0 1px ;
+    border-radius: 10px;
+    padding: 10px;
+}
+.preview-img{
+    height: 18rem;
+    overflow: hidden;
+}
+.card-title{
+    font-weight: bold;
+    color: #ef6603;
+}
+.btn-outline-primary {
+    border-color: #ef6603 !important;
+    color: #ef6603 !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ef6603 !important;
+    color: white !important;
+}
+#mentorship {
+    padding: 60px 0;
+    background-color: #fff;
+}
+.icon {
+    font-size: 40px;
+    color: #ef6603;
+}
+.benefit-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 5px 0 0 #ef6603;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 12px #ef6603;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.benefit-card h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    color: #666;
+    font-size: 14px;
+}
+.icon {
+    display: inline-block;
+    font-size: 2rem;
+}
+.card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border-radius: 12px;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
