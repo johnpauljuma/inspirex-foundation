@@ -8,7 +8,7 @@
   <meta name="description" content="">
   <meta name="keywords" content="">
 
-  <!-- Favicons -->
+   <!-- Favicons -->
   <link href="assets/img/faviconn.png" rel="icon"> 
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
@@ -19,47 +19,91 @@
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!--<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">-->
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-  <link href="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
-  <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
-  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <!------ Include the above in your HEAD tag ---------->
-
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
   <link rel="stylesheet" href="./assets/css/about.css">
+  
+
+  <style>
+    :root {
+      --inspirex-primary: rgb(227, 139, 41); /* Warm orange */
+      --inspirex-accent: rgb(241, 166, 97); /* Peach */
+      --inspirex-light: #FFD8A9;  /* Light beige */
+      --inspirex-soft: #FDEEDC;  /* Cream */
+    }
+
+    .nav-container{
+      width: 100%; padding-left: 20px; padding-right: 20px; margin-left: 20px; margin-right: 20px;
+    }
+
+    .navmenu ul li a {
+      font-size: 18px; 
+      text-decoration: none;
+      font-family: 'lato';
+      
+    }
+
+    .dropdown ul li a {
+      font-size: 18px; 
+      text-decoration: none;
+      font-family: 'lato';
+    }
+
+    .sitename{
+      font-size: 30px; 
+      font-weight: bold; 
+      color: #000; 
+      text-decoration: none;
+      font-family: 'lato';
+    }
+
+    .donor-card {
+      display: flex;
+      background-color:#E38B29; 
+      border-radius: 10px; 
+      padding: 5px; 
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .success-story-card {
+      background-color: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    .swiper-pagination{
+      color: #ef6603; 
+     
+    }
+  </style>
 </head>
 
 <body class="index-page">
-
-  <header id="header" class="header d-flex align-items-center fixed-top" style="background-color: #E38B29; margin-bottom: 20px;">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
+  <header id="header" class="header d-flex align-items-center fixed-top" style="background-color: #E38B29; margin-bottom: 20px; color: #000;">
+    <div class="container-fluid nav-container position-relative d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center">
         <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">INSPIREX FOUNDATION</h1>
-        
+        <!-- <img src="assets/img/jp-digital.svg" alt="" style="width: 50px; height: 50px;"> -->
+        <h2 class="sitename">INSPIREX FOUNDATION</h2>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu" >
         <ul>
           <li><a href="index.html" >Home</a></li>
-          <li class="dropdown active"><a href="about.html"><span>About Us</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <li class="dropdown"><a href="about.html" class="active"><span>About Us</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
-              <li><a href="#mission-vision">Mission & Vision</a></li>
-              <li><a href="#impact">Our Impact</a></li>
-              <li><a href="#team">Our Team</a></li>
-              <li><a href="#board">Board of Directors</a></li>
-              <li><a href="#finance-donors">Finance & Donors</a></li>
+              <li><a href="about.html#mission-vision">Mission & Vision</a></li>
+              <li><a href="about.html#impact">Our Impact</a></li>
+              <li><a href="about.html#team">Our Team</a></li>
+              <li><a href="about.html#board">Board of Directors</a></li>
+              <li><a href="about.html#finance-donors">Finance & Donors</a></li>
             </ul>
           </li>
           <li class="dropdown"><a href="our-programs.html"><span>Our Programs</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
@@ -88,89 +132,98 @@
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
 
   <main class="main">
     <!-- About Section -->
-    <section id="about" class="about section page-title" >
-      <!-- Hero Image -->
-      <div class="about-hero">
-        <img src="./assets/img/about3.png" alt="About Us" class="hero-img">
-        <div class="hero-overlay">
-          <h1 style="color: #fff;">Igniting Potential and Expanding Opportunities</h1>
-        </div>
-      </div>      
-    
-       <!-- Section Title -->
-       <div class="container section-title " data-aos="fade-up">
-        <h2></h2>
-        <p>Who We Are</p>
-      </div><!-- End Section Title -->
-      
-      <div class="container">
-        <div class="row gy-4 align-items-center">
-          <div>
-            <p class="text-left" style="width: 50%; margin: auto;">
-              At InspireX Foundation, we are committed to helping young people break free from traditional career constraints and pursue fulfilling paths that align with their passions and potential.
-            </p>
-          </div>
-          <!-- Left Column: Content -->
-          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
-            
-            <ul class="custom-list text-left">
-              <li><i class="bi bi-check2-circle"></i> <span>Empowering youth through mentorship, financial support, and experiential learning.</span></li>
-              <li><i class="bi bi-check2-circle"></i> <span>Building a community of mentors, industry leaders, and innovators.</span></li>
-              <li><i class="bi bi-check2-circle"></i> <span>Providing hands-on opportunities to shape purpose-driven careers.</span></li>
-            </ul>
-          </div>
-      
-          <!-- Right Column: Light Bulb Icon -->
-          <div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="200">
-            <i class="bi bi-lightbulb-fill" style="font-size: 10rem; color: #fbc02d;"></i>
+    <section id="about" class="about section page-title" 
+              style="position: relative; 
+                      background: url('./assets/img/about/hero1.png') no-repeat center center/cover; 
+                      background-attachment: fixed; 
+                      padding: 100px 0; 
+                      color: #fff;">
 
-            <div class="text-end mt-0">
-              <a href="#mission-vision" class="btn" style="background-color: #ef6603; color: #fff;">
-                <span>Learn More</span> <i class="bi bi-arrow-down"></i>
-              </a>              
+        <!-- Dark Overlay -->
+        <div style="position: absolute; 
+                    top: 0; left: 0; right: 0; bottom: 0; 
+                    background-color: rgba(0, 0, 0, 0.6); 
+                    z-index: 1;"></div>
+
+        <!-- Content Over Image -->
+        <div class="container" style="position: relative; z-index: 2;">
+          <div class="row justify-content-center text-center" data-aos="fade-up" style="font-family: lato; margin-bottom: 10%;">
+            <div class="col-lg-10">
+              <h1 class="display-4 fw-bold" style="font-family: lato;">Igniting Potential and Expanding Opportunities</h1>
+              <p class="lead mt-3" style="font-size: 28px;">InspireX Foundation is dedicated to empowering youth through mentorship, financial support, and experiential learning opportunities.</p>
+            </div>
+          </div>
+
+          <div class="row gy-4 align-items-center">
+            <!-- Left Column: Description + List -->
+            <div class="col-lg-8" data-aos="fade-right" style="font-family: lato;">
+              <p style="font-size: 1.7rem;">
+                At <strong>InspireX Foundation</strong>, we help young people break free from traditional career constraints and pursue fulfilling paths that align with their passions and potential.
+              </p>
+              <ul class="list-unstyled mt-4" style="font-size: 1.5rem;">
+                <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> Empowering youth through mentorship, financial support, and experiential learning.</li>
+                <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> Building a community of mentors, industry leaders, and innovators.</li>
+                <li><i class="bi bi-check2-circle text-warning me-2"></i> Providing hands-on opportunities to shape purpose-driven careers.</li>
+              </ul>
+            </div>
+
+            <!-- Right Column: Icon + Button -->
+            <div class="col-lg-4 text-center" data-aos="fade-left">
+              <i class="bi bi-lightbulb-fill" style="font-size: 10rem; color: #fbc02d;"></i>
+              <div class="mt-4">
+                <a href="#mission-vision" 
+                  class="btn" 
+                  style="background-color: #ef6603; color: #fff; padding: 12px 30px; border-radius: 30px;">
+                  Learn More <i class="bi bi-arrow-down ms-1"></i>
+                </a>
+              </div>
             </div>
           </div>
         </div>
-      </div>      
-    </section><!-- /About Section -->   
-     
-    <!-- Mission Section -->
-    <section id="mission-vision" class="features section">
+     </section>
 
-      <div class="container">
-        <ul class="nav nav-tabs row  d-flex" data-aos="fade-up" data-aos-delay="100">
-          <li class="nav-item col-4 ">
+    <!-- Mission Section -->
+    <section id="mission-vision" class="features section" style="background: rgb(241, 166, 97, 0.2);">
+      <div class="" style="width: 85%; margin: auto;">
+        <div class="nav nav-tabs row d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
+          
+          <!-- Mission -->
+          <div class="nav-item col-4">
             <a class="nav-link active show mission" data-bs-toggle="tab" data-bs-target="#mission">
               <i class="bi bi-flag"></i>
               <h4 class="d-none d-lg-block">Our Mission</h4>
             </a>
-          </li>
-          <li class="nav-item col-4 ">
+          </div>
+
+          <!-- Vision -->
+          <div class="nav-item col-4">
             <a class="nav-link mission" data-bs-toggle="tab" data-bs-target="#vision">
               <i class="bi bi-eye"></i>
               <h4 class="d-none d-lg-block">Our Vision</h4>
             </a>
-          </li>
-          <li class="nav-item col-4 ">
+          </div>
+
+          <!-- Values -->
+          <div class="nav-item col-4">
             <a class="nav-link mission" data-bs-toggle="tab" data-bs-target="#values">
               <i class="bi bi-gem"></i>
               <h4 class="d-none d-lg-block">Our Values</h4>
             </a>
-          </li>
-        </ul><!-- End Tab Nav -->
-
+          </div>
+          
+        </div><!-- End Tab Nav -->
+      
         <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
 
           <div class="tab-pane fade active show" id="mission">
-            <div class="row">
+            <div class="row" style="justify-content: space-between;">
               <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
-                <h3>Our Mission</h3>
+                <h3 style="color: #ef6603; margin-bottom: 15px;">Our Mission</h3>
                 <p class="fst-italic">
                   We help young people break free from traditional career constraints and pursue fulfilling paths aligned with their passions and potential through mentorship, financial support, and experiential learning.
                 </p>
@@ -187,16 +240,16 @@
                 </p>
               </div>
               
-              <div class="col-lg-6 order-1 order-lg-2 text-center">
-                <img src="./assets/img/about/mission1.png" alt="" class="img-fluid mission-img">
+              <div class="col-lg-5 order-1 order-lg-2 ">
+                <img src="./assets/img/about/mission1.png" alt="" class="img-fluid mission-img " style="width: 100%; border-radius: 10px;">
               </div>
             </div>
           </div><!-- End Tab Content Item -->
 
           <div class="tab-pane fade" id="vision">
-            <div class="row">
+            <div class="row" style="justify-content: space-between;">
               <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
-                <h3>Our Vision</h3>
+                <h3 style="color: #ef6603; margin-bottom: 15px;">Our Vision</h3>
                 <p>
                     We envision a world where every young person has the freedom and support to pursue a fulfilling career aligned with their passions and potential.
                 </p>
@@ -216,16 +269,16 @@
                     Our vision is to bridge the gap between ambition and opportunity, ensuring that every young person—regardless of background—can thrive in an environment that nurtures creativity, resilience, and growth.
                 </p>
             </div>            
-              <div class="col-lg-6 order-1 order-lg-2 text-center">
-                <img src="assets/img/about/vision.png" alt="" class="img-fluid">
+              <div class="col-lg-5 order-1 order-lg-2 text-center">
+                <img src="assets/img/about/vision.png" alt="" class="img-fluid" style="width: 100%; border-radius: 10px;">
               </div>
             </div>
           </div><!-- End Tab Content Item -->
 
           <div class="tab-pane fade" id="values">
-            <div class="row">
+            <div class="row" style="justify-content: space-between;">
               <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
-                  <h3>Our Values</h3>
+                  <h3 style="color: #ef6603; margin-bottom: 15px;">Our Values</h3>
                   <p>
                       At InspireX Foundation, our core values guide everything we do. We believe in empowering young people to discover their potential, break barriers, and create meaningful careers. Through our programs, we cultivate an environment of growth, innovation, and inclusivity, ensuring that every individual has the opportunity to thrive.
                   </p>
@@ -240,8 +293,8 @@
                       These values shape our mission, ensuring that we provide young people with opportunities to explore, grow, and succeed in their chosen paths.
                   </p>
               </div>
-              <div class="col-lg-6 order-1 order-lg-2 text-center">
-                <img src="assets/img/about/values1.png" alt="" class="img-fluid">
+              <div class="col-lg-5 order-1 order-lg-2 text-center">
+                <img src="assets/img/about/values1.png" alt="" class="img-fluid" style="width: 100%; border-radius: 10px;">
               </div>
             </div>
           </div><!-- End Tab Content Item -->
@@ -249,33 +302,20 @@
       </div>
     </section><!-- /Mission & Vision Section -->
 
-    <!-- Call To Action Section -->
-    <section id="call-to-action" class="call-to-action section dark-background">
-      <div class="container">
-        <div class="row" data-aos="zoom-in" data-aos-delay="100">
-          <div class="col-xl-9 text-center text-xl-start" style="margin: auto;">
-            <h3 class="cta-btn">Call To Action</h3>
-            <p>Join us in shaping a future where young people are free to pursue their passions and create lasting impact</p>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Call To Action Section -->
-
-    <section id="impact" class="impact-section py-5">
+    <section id="impact" class="impact-section py-5" style="background: var(--inspirex-light); ">
       <div class="container">
         <!-- Section Title -->
         <div class="text-center mb-5" data-aos="fade-up">
           <!-- Section Title -->
-          <div class="container section-title text-left" data-aos="fade-up">
-            <h2>impact</h2>
-            <p>Our Impact</p>
+          <div class="container section-title text-left" data-aos="fade-up" style="text-align: left;">
+            <p style="color: #ef6603;">Our Impact</p>
           </div><!-- End Section Title -->
 
-          <p class="lead">Empowering young people, transforming lives, and building a future full of opportunities.</p>
+          <p class="lead" style="text-align: left;">Empowering young people, transforming lives, and building a future full of opportunities.</p>
         </div>
     
         <!-- Key Metrics Section -->
-        <div class="row text-center mb-5">
+        <div class="row text-center mb-5" style="background-color: #E38B29;">
           <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up">
             <i class="bi bi-people-fill icon-large text-primary"></i>
             <h3 class="fw-bold">5,000+</h3>
@@ -310,7 +350,7 @@
         </div>
       </div>
 
-      <div class="testimonials container" data-aos="fade-up" data-aos-delay="100">
+      <div id="testimonials" class="testimonials container" data-aos="fade-up" data-aos-delay="100">
         <h3 style="margin-top: 20px; font-weight: bold;">Success Stories</h3>
 
         <div class="swiper init-swiper">
@@ -325,7 +365,8 @@
               "pagination": {
                 "el": ".swiper-pagination",
                 "type": "bullets",
-                "clickable": true
+                "clickable": true,
+                "color": "#ef6603"
               },
               "breakpoints": {
                 "320": {
@@ -335,14 +376,15 @@
                 "1200": {
                   "slidesPerView": 3,
                   "spaceBetween": 10
+                  
                 }
               }
             }
           </script>
-          <div class="swiper-wrapper">
+          <div class="swiper-wrapper" >
 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
+            <div class="swiper-slide" >
+              <div class="testimonial-item success-story-card" style="background-color: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
                 <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
                 <h3>Saul Goodman</h3>
                 <h4>Ceo &amp; Founder</h4>
@@ -350,7 +392,7 @@
                   <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                 </div>
                 <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
+                  <i class="bi bi-quote quote-icon-left"></i> 
                   <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
                   <i class="bi bi-quote quote-icon-right"></i>
                 </p>
@@ -358,7 +400,7 @@
             </div><!-- End testimonial item -->
 
             <div class="swiper-slide">
-              <div class="testimonial-item">
+              <div class="testimonial-item success-story-card" style="background-color: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
                 <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
                 <h3>Sara Wilsson</h3>
                 <h4>Designer</h4>
@@ -374,7 +416,7 @@
             </div><!-- End testimonial item -->
 
             <div class="swiper-slide">
-              <div class="testimonial-item">
+              <div class="testimonial-item success-story-card" style="background-color: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
                 <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
                 <h3>Jena Karlis</h3>
                 <h4>Store Owner</h4>
@@ -390,7 +432,7 @@
             </div><!-- End testimonial item -->
 
             <div class="swiper-slide">
-              <div class="testimonial-item">
+              <div class="testimonial-item success-story-card" style="background-color: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
                 <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
                 <h3>Matt Brandon</h3>
                 <h4>Freelancer</h4>
@@ -406,7 +448,7 @@
             </div><!-- End testimonial item -->
 
             <div class="swiper-slide">
-              <div class="testimonial-item">
+              <div class="testimonial-item success-story-card" style="background-color: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
                 <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
                 <h3>John Larson</h3>
                 <h4>Entrepreneur</h4>
@@ -422,7 +464,7 @@
             </div><!-- End testimonial item -->
 
           </div>
-          <div class="swiper-pagination"></div>
+          <div class="swiper-pagination" style="color: #0c0c0cc5; "></div>
         </div>
       </div>
     </section>    
@@ -432,14 +474,96 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Team</h2>
-        <p>Our Team</p>
+        <p style="color: #ef6603;">Our Team</p>
       </div><!-- End Section Title -->
 
       <div class="container">
-
         <div class="row gy-4">
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-1.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Walter White</h4>
+                <span>Chief Executive Officer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
 
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-2.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Sarah Johnson</h4>
+                <span>Product Manager</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-3.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>William Anderson</h4>
+                <span>CTO</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-4.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Amanda Jepson</h4>
+                <span>Accountant</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+        </div>
+      </div>
+    </section><!-- /Team Section -->
+
+    <!-- Board of Directors Section -->
+    <section id="board" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <p style="color: #ef6603;">Our Board of Directors</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
             <div class="team-member">
               <div class="member-img">
@@ -513,18 +637,8 @@
           </div><!-- End Team Member -->
         </div>
       </div>
-    </section><!-- /Team Section -->
 
-    <!-- Board of Directors Section -->
-    <section id="board" class="team section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Directors</h2>
-        <p>Our Board of Directors</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
+       <div class="container mt-5" >
         <div class="row gy-4">
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
             <div class="team-member">
@@ -605,11 +719,10 @@
       <div class="container">
         <!-- Section Title -->
         <div class="text-center mb-5" data-aos="fade-up">
-          <div class="container section-title text-left" data-aos="fade-up">
-            <h2>Finance</h2>
+          <div class="container section-title text-left" data-aos="fade-up" style="text-align: left; color: #ef6603;">
             <p>Finance & Donors</p>
           </div>
-          <p class="text-muted">Committed to transparency, impact, and gratitude for our generous supporters.</p>
+          <p class="text-muted" style="text-align: left;">Committed to transparency, impact, and gratitude for our generous supporters.</p>
         </div><!-- End Section Title -->
     
         <!-- Finance Transparency -->
@@ -629,7 +742,7 @@
         </div>
     
         <!-- Impact Counters -->
-        <div class="row text-center mb-5">
+        <div class="row text-center mb-5" style="background-color: #E38B29;">
           <div class="col-md-4" data-aos="zoom-in">
             <i class="bi bi-cash-coin text-success" style="font-size: 3rem;"></i>
             <h3 class="fw-bold mt-2">$1.2M+</h3>
@@ -648,14 +761,14 @@
         </div>
     
         <!-- Donors & Partners -->
-        <div class="text-center mb-5" data-aos="fade-up" style="border-top: #ef6603 solid 2px; margin-top: 10px; border-bottom: #ef6603 solid 2px;">
-          <h3 class="fw-bold text-left">Our Donors & Partners</h3>
-          <p>We are grateful for the generous support from individuals and organizations.</p>
+        <div class="text-center mb-5" data-aos="fade-up" style="margin-top: 10px; border-bottom: #ef6603 solid 2px;">
+          <h3 class="fw-bold" style="text-align: left; color: #ef6603;">Our Donors & Partners</h3>
+          <p style="text-align: left;">We are grateful for the generous support from individuals and organizations.</p>
           
-          <div class="row justify-content-center">
+          <div class="row justify-content-center d-flex">
             <!-- Donor Card 1 -->
             <div class="col-md-3 col-sm-6 mb-3" data-aos="flip-left">
-              <div class="card shadow-sm border-0">
+              <div class="card shadow-sm border-0 donor-card h-100" >
                 <div class="card-body text-center">
                   <i class="bi bi-person-circle text-primary" style="font-size: 3rem;"></i>
                   <h5 class="mt-2">Donor Name 1</h5>
@@ -666,7 +779,7 @@
         
             <!-- Donor Card 2 -->
             <div class="col-md-3 col-sm-6 mb-3" data-aos="flip-left" data-aos-delay="200">
-              <div class="card shadow-sm border-0">
+              <div class="card shadow-sm border-0 donor-card h-100">
                 <div class="card-body text-center">
                   <i class="bi bi-building text-success" style="font-size: 3rem;"></i>
                   <h5 class="mt-2">Organization 2</h5>
@@ -677,7 +790,7 @@
         
             <!-- Donor Card 3 -->
             <div class="col-md-3 col-sm-6 mb-3" data-aos="flip-left" data-aos-delay="400">
-              <div class="card shadow-sm border-0">
+              <div class="card shadow-sm border-0 donor-card h-100">
                 <div class="card-body text-center">
                   <i class="bi bi-globe text-warning" style="font-size: 3rem;"></i>
                   <h5 class="mt-2">Global Impact</h5>
@@ -688,7 +801,7 @@
         
             <!-- Donor Card 4 -->
             <div class="col-md-3 col-sm-6 mb-3" data-aos="flip-left" data-aos-delay="600">
-              <div class="card shadow-sm border-0">
+              <div class="card shadow-sm border-0 donor-card h-100">
                 <div class="card-body text-center">
                   <i class="bi bi-heart-fill text-danger" style="font-size: 3rem;"></i>
                   <h5 class="mt-2">Charity Foundation</h5>
@@ -708,87 +821,81 @@
       </div>
     </section>    
   </main>
-  <hr style="background-color:#fd7e14; height: 5px;">
-
-  <h2 style="font-weight: 900;"><center>INSPIREX FOUNDATION</center></h2>
-
+  
   <footer id="footer" class="footer dark-background" style="text-align: left; padding-top: 0;">
-    
-    <div class="container bottom_border mt-0 " >
-      
-      <div class="row bottom_border">
-      <div class=" col-sm-4 col-md col-sm-4  col-12 col">
-        <h5 class="headin5_amrc col_white_amrc pt2">Find us</h5>
-        <!--headin5_amrc-->
-        <p class="mb10">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
-        <p><i class="fa fa-location-arrow"></i> 9878/25 sec 9 rohini 35 </p>
-        <p><i class="fa fa-phone"></i>  +91-9999878398  </p>
-        <p><i class="fa fa fa-envelope"></i> info@example.com  </p>
+    <div class="container bottom_border mt-0 mb-0 pb-0">
+      <div class="row bottom_border py-4">
+
+        <!-- About / Find Us -->
+        <div class="col-sm-4 col-md-3 col-12">
+          <h5 class="headin5_amrc col_white_amrc pt2">InspireX Foundation</h5>
+          <p class="mb-3">Igniting potential and expanding opportunities for young people through mentorship, financial support, and experiential learning.</p>
+          <p><i class="fa fa-location-arrow"></i> Nairobi, Kenya</p>
+          <p><i class="fa fa-phone"></i> +254 746 513 049</p>
+          <p><i class="fa fa-envelope"></i> info@inspirexfoundation.org</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-sm-4 col-md-3 col-6">
+          <h5 class="headin5_amrc col_white_amrc pt2">Quick Links</h5>
+          <ul class="footer_ul_amrc">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="our-programs.html">Our Programs</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="news.html">News & Updates</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div class="col-sm-4 col-md-3 col-6">
+          <h5 class="headin5_amrc col_white_amrc pt2">Our Programs</h5>
+          <ul class="footer_ul_amrc">
+            <li><a href="fellowship-programs.html">Fellowship Programs</a></li>
+            <li><a href="fellowship-programs.html#mentorship">Mentorship Programs</a></li>
+            <li><a href="fellowship-programs.html#opportunities-exposure">Opportunities Exposure</a></li>
+            <li><a href="fellowship-programs.html#financial-assitance">Financial Assistance</a></li>
+            <li><a href="fellowship-programs.html#peers">Celebrating Peers Acchievements</a></li>
+            <li><a href="workshop-community-forums.html">Workshop and Community Forums</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-sm-4 col-md-3 col-12">
+          <h5 class="headin5_amrc col_white_amrc pt2">Stay Connected</h5>
+          <p>Subscribe to get updates about our programs and impact.</p>
+          <form class="d-flex">
+            <input type="email" class="form-control me-2" placeholder="Your Email">
+            <button type="submit" class="btn btn-warning">Subscribe</button>
+          </form>
+        </div>
       </div>
 
-      <div class=" col-sm-4 col-md  col-6 col">
-      <h5 class="headin5_amrc col_white_amrc pt2">Quick links</h5>
-      <!--headin5_amrc-->
-      <ul class="footer_ul_amrc">
-      <li><a href="http://webenlance.com">Image Rectoucing</a></li>
-      <li><a href="http://webenlance.com">Clipping Path</a></li>
-      <li><a href="http://webenlance.com">Hollow Man Montage</a></li>
-      <li><a href="http://webenlance.com">Ebay & Amazon</a></li>
-      <li><a href="http://webenlance.com">Hair Masking/Clipping</a></li>
-      <li><a href="http://webenlance.com">Image Cropping</a></li>
-      </ul>
-      <!--footer_ul_amrc ends here-->
+      <!-- Bottom Links -->
+      <div class="container mb-3">
+        <p class="text-center mb-2 mt-3">
+          &copy; 2025 InspireX Foundation | Designed with ❤️ to empower the youth
+        </p>
       </div>
 
-      <div class=" col-sm-4 col-md  col-6 col">
-      <h5 class="headin5_amrc col_white_amrc pt2">Quick links</h5>
-      <!--headin5_amrc-->
-      <ul class="footer_ul_amrc">
-      <li><a href="http://webenlance.com">Remove Background</a></li>
-      <li><a href="http://webenlance.com">Shadows & Mirror Reflection</a></li>
-      <li><a href="http://webenlance.com">Logo Design</a></li>
-      <li><a href="http://webenlance.com">Vectorization</a></li>
-      <li><a href="http://webenlance.com">Hair Masking/Clipping</a></li>
-      <li><a href="http://webenlance.com">Image Cropping</a></li>
-      </ul>
-      <!--footer_ul_amrc ends here-->
-      </div>
-
-      <div class=" col-sm-4 col-md  col-12 col">
-      <h5 class="headin5_amrc col_white_amrc pt2">Follow us</h5>
-      <!--headin5_amrc ends here-->
-
-      <ul class="footer_ul2_amrc">
-      <li><a href="#"><i class="fab fa-twitter fleft padding-right"></i> </a><p>Lorem Ipsum is simply dummy text of the printing...<a href="#">https://www.lipsum.com/</a></p></li>
-      <li><a href="#"><i class="fab fa-twitter fleft padding-right"></i> </a><p>Lorem Ipsum is simply dummy text of the printing...<a href="#">https://www.lipsum.com/</a></p></li>
-      <li><a href="#"><i class="fab fa-twitter fleft padding-right"></i> </a><p>Lorem Ipsum is simply dummy text of the printing...<a href="#">https://www.lipsum.com/</a></p></li>
-      </ul>
-      <!--footer_ul2_amrc ends here-->
-      </div>
-      
-      </div>
-
-      <div class="container  mb-2">
-        <ul class="foote_bottom_ul_amrc">
-        <li><a href="http://webenlance.com">Home</a></li>
-        <li><a href="http://webenlance.com">About</a></li>
-        <li><a href="http://webenlance.com">Services</a></li>
-        <li><a href="http://webenlance.com">Pricing</a></li>
-        <li><a href="http://webenlance.com">Blog</a></li>
-        <li><a href="http://webenlance.com">Contact</a></li>
-        </ul>
-        <!--foote_bottom_ul_amrc ends here-->
-        <p class="text-center">Copyright @2025 | Designed With by <a href="#">InspireX Foundation</a></p>
-        </div> 
-
-      <div class="social-links d-flex justify-content-center mb-2">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-skype"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+      <!-- Social Media -->
+      <div class="social-links d-flex justify-content-center pb-0">
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
       </div>
     </div>
+    <!-- Preloader -->
+  <div class="d-flex align-items-center justify-content-center mt-3"  style="margin-bottom: 0; font-size: 12px; font-family: lato;">
+    <p class="text-center mb-1" style="color: rgb(107, 107, 113);">
+     Developed by: <a href="#" class="text-decoration-none">John Paul </a>
+      
+    </p>
+  </div>
   </footer>
 
   <!-- Scroll Top -->

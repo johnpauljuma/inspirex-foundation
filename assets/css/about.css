@@ -94,3 +94,61 @@
     filter: grayscale(0%);
   }
   
+  .nav-tabs {
+    border-bottom: none; /* remove default Bootstrap line */
+  }
+
+  .nav-tabs .nav-item {
+    padding: 0; 
+    margin: 5px;
+    flex: 1; /* make tabs equal width */
+  }
+
+  .nav-tabs .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7; 
+    border-radius: 15px; /* rounded corners */
+    padding: 20px;
+    transition: all 0.3s ease;
+    color: #333;
+    font-weight: 600;
+    border: none; /* remove Bootstrap default border */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .nav-tabs .nav-link i {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    color: var(--inspirex-primary, #091057);
+  }
+
+  .nav-tabs .nav-link.active,
+  .nav-tabs .nav-link:hover {
+    background: #E38B29; /* active background */
+    color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+  .nav-tabs .nav-link.active i,
+  .nav-tabs .nav-link:hover i {
+    color: #fff;
+  }
+
+  .image-3d {
+  display: block;
+  width: 300px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), 
+              0 5px 15px rgba(0, 0, 0, 0.2);
+  transform: perspective(1000px) rotateX(5deg) rotateY(-5deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image-3d:hover {
+  transform: perspective(1000px) rotateX(0) rotateY(0) scale(1.05);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.6);
+}
